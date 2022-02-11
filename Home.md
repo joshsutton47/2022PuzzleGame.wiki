@@ -8,6 +8,16 @@ _**Version 1.0**_
 
 # Game Overview
 
+**TITLE**: Froggy Freedom
+
+**PLATFORM**: PC
+
+**GENRE**: Puzzle
+
+**RATING**: (E) ESRB
+
+**TARGET**: Casual gamers
+
 ## High Concept
 
 Froggy Freedom is a puzzle game where players are a group of frogs that are attempting to return to their pond. Players will act on behalf of a group of frogs attempting to catapult their way back to their home.
