@@ -18,7 +18,9 @@ Froggy Freedom is a puzzle game where players are a group of frogs that are atte
 
 ## Unique Selling Points
 
-* 
+* Unique Art Style
+
+* Interesting Game Mechanics
 
 # Game Objectives
 
@@ -27,3 +29,15 @@ Players will be tasked with decided the angle and strength that their frogs are 
 ## Sub Objectives
 
 Players will additionally be tasked with avoiding potential dangers and obstacles as their frogs fly through the air back towards the pond.
+
+# Premise
+
+A group of frogs have left their pond and are attempting to make their way back to the pond. They have decided to catapult themselves back into the pond; however, their are many obstacles that stand between them and their goal.
+
+## Game Setting
+
+The game takes place in the woods near a pond.
+
+## Player’s Role
+
+The Player will be playing as the group of displaced frogs who are trying to get home.
