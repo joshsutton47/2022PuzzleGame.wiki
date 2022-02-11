@@ -1,6 +1,9 @@
 **Froggy Freedom Concept Document**
+
 _**Josh Sutton**_
+
 _**Version 1.0**_
+
 ***
 
 # Game Overview
