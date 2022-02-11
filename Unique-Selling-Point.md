@@ -1,0 +1,1 @@
+The Unique Selling Points of this game are its unique art style and its interesting gameplay mechanics.
